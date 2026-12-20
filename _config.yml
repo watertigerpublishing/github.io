@@ -1,0 +1,4 @@
+title: "Water Tiger Publishing"
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+plugins:
+  - jekyll-include-cache
