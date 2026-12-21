@@ -3,9 +3,40 @@ layout: single
 title: "Water Tiger Publishing"
 ---
 
-Stay tuned for the upcoming release of our exciting new collection of poetry and art *Backstroke to Heaven* by poet Raina Kingsley and artist Julie Allender, both based in Ōtautahi, Aotearoa.
+## Backstroke to Heaven {#backstroke}
 
-## Contact
+![Front cover of Backstroke to Heaven, Poems by Raina Kingsley, Art by Julie Allender](/assets/images/Backstroke-Front-Cover.png)
+
+Stay tuned for the upcoming release of our exciting new collection of poetry and art *Backstroke to Heaven* by poet Raina Kingsley and artist Julie Allender, both based in Ōtautahi, Aotearoa. The book is expected to launch in April 2027.
+
+## Creatives {#creatives}
+
+{% include figure image_path="/assets/images/Raina-Julie.jpeg" alt="Raina and Julie" caption="Raina and Julie, September 2026" %}
+
+### Raina Kingsley
+
+Raina is Ngāi Tahu and Ngāti Māmoe through her mother, Rei Kanuia Taipana. Raina is Ngāti Kahungunu and Rangitāne through her father, Tipene Matua Tutaki. She was raised on her father’s land in Wanstead and has lived in Christchurch since 1988.
+
+She has been sharing her poetry in Christchurch since 2014 after participating in Survivor Poetry at the Word Festival. Places where Raina’s poems have been heard include Catalyst monthly open mic nights, Airing Cupboard Women Poets, Canterbury Poets Collective Autumn and Spring seasons, the Hagley Writers School 2017 and 2025. She has had poems published in *New Zealand Poetry Yearbook*, *Catalyst*, *Leaving the Red Zone*, *Voiceprints* and *Te Awa O Kupu*.
+
+### Julie Allender
+
+Julie is a New Zealand artist whose love of painting began at the age of eight, inspired by growing up with a sister and aunt who were both artists. She spent 22 years working in banking before returning to her creative roots as a mature student, completing a Bachelor of Applied Visual Arts at CPIT. Her work moves between traditional oil painting and digital art, and for Backstroke to Heaven she has brought these two worlds together. Now retired from business ownership, she travels and makes time for painting and new creative adventures. Her collaboration with Raina on *Backstroke to Heaven* brings together two lifelong passions — art and storytelling — and celebrates the unexpected places where words and images meet.
+
+## About {#about}
+
+Water Tiger Publishing specialises in quality books on art, poetry and creative expression. We are a collaboration between Raina and Julie, friends since our children Lucy and Robert were babies, twenty-six years ago.  
+
+Our joint creative collaborations include the painting/poem project, *Power Star* and the poem/painting project *1986 the Last Time I Danced on the Beach*.  We also worked through the *Artist’s Way* with other friends in a group we named the Godwits, described as “the laughingest group” by one of our number. In 2025 we put together a group of poems and art called *Tea for Three*.
+
+For *Backstroke to Heaven*, Raina chose the poems and then Julie responded by finding and creating art for the poems that spoke to her. She also created the book cover and the section dividers.
+For fun we have learnt a piano duet. We love playing board games and working on scrapbooking albums with our friends.
+
+Raina and Julie are based in Ōtautahi, Aotearoa, and love all art that explores self-expression and helps people to see the familiar in new ways.
+
+## Contact {#contact}
+
+To contact the team at Water Tiger Publishing, please use this form. Enquiries about pre-ordering, reviewing and retailing our coming collection *Backstroke to Heaven* are especially welcome.
 
 <form action="https://api.web3forms.com/submit" method="POST">
 <p>
@@ -23,3 +54,11 @@ Stay tuned for the upcoming release of our exciting new collection of poetry and
 </p>
 <button type="submit">Submit</button>
 </form>
+
+## Other Creatives We Love {#love}
+
+- [Catalyst Literary Arts Journal](https://www.facebook.com/catalyst.journal)
+- [Canterbury Poets' Collective](https://canterburypoets.org.nz) Poetry in Performance Seasons
+- [The Airing Cupboard Women Poets](https://www.cinch.org.nz/categories/a-z/a/1139/entries/4149)
+- [Hagley Writers Institute](https://hagleywriters.net)
+- [SlieKing](https://www.instagram.com/slieking909/) and his music EP [*Ebs&Flows*](https://msha.ke/ebsandflows) on the [StoneStack Label](https://www.instagram.com/stonestack_label/)

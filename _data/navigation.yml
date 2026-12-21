@@ -1,0 +1,11 @@
+main:
+  - title: "Backstroke to Heaven"
+    url: "/#backstroke"
+  - title: "Creatives"
+    url: "/#creatives"
+  - title: "Contact"
+    url: "/#contact"
+  - title: "About"
+    url: "/#about"
+  - title: "We Love"
+    url: "/#love"
