@@ -7,7 +7,9 @@ title: "Water Tiger Publishing"
 
 ![Front cover of Backstroke to Heaven, Poems by Raina Kingsley, Art by Julie Allender](/assets/images/Backstroke-Front-Cover.png)
 
-Stay tuned for the upcoming release of our exciting new collection of poetry and art *Backstroke to Heaven* by poet Raina Kingsley and artist Julie Allender, both based in Ōtautahi, Aotearoa. The book is expected to launch in April 2027.
+Stay tuned for the upcoming release of our exciting new collection of poetry and art, *Backstroke to Heaven*, by poet Raina Kingsley and artist Julie Allender, both based in Ōtautahi, Aotearoa. The book is expected to launch in April 2027.
+
+The collection takes its title from the final line of the poem "On a Day Like Today," which was inspired by the sweeping view down Levels Valley. Raina wrote the piece while visiting the area when her cousin was being cared for in a hospice in Timaru, and the poem captures the enduring memory of that vast, open valley and the many blues.
 
 ## Creatives {#creatives}
 
