@@ -29,14 +29,17 @@ Fabrics featuring Julie's work can be purchased on [Spoonflower](https://www.spo
 
 ## About {#about}
 
-Water Tiger Publishing specialises in quality books on art, poetry and creative expression. We are a collaboration between Raina and Julie, friends since our children Lucy and Robert were babies, twenty-six years ago.  
+Water Tiger Publishing specialises in quality books of poetry and art. Our first book, *Backstroke to Heaven*, is a collaboration between Raina and Julie, who have been friends for twenty-six years.  
 
-Our joint creative collaborations include the painting/poem project, *Power Star* and the poem/painting project *1986 the Last Time I Danced on the Beach*.  We also worked through the *Artist’s Way* with other friends in a group we named the Godwits, described as “the laughingest group” by one of our number. In 2025 we put together a group of poems and art called *Tea for Three*.
+Their joint projects include the painting/poem project, *Power Star* and the poem/painting project *1986 the Last Time I Danced on the Beach*. 
 
-For *Backstroke to Heaven*, Raina chose the poems and then Julie responded by finding and creating art for the poems that spoke to her. She also created the book cover and the section dividers.
-For fun we have learnt a piano duet. We love playing board games and working on scrapbooking albums with our friends.
+They also worked through the *Artist’s Way* by Julia Cameron with other friends. This group was described by one of their number as “the laughingest group” she had ever been involved in.
 
-Raina and Julie are based in Ōtautahi, Aotearoa, and love all art that explores self-expression and helps people to see the familiar in new ways.
+In 2025 Julie and Raina put together a group of three artworks and poems called *Tea for Three*.
+
+For *Backstroke to Heaven*, Raina chose the poems and then Julie chose art from her collection as well as creating some new images for the poems that spoke to her. Julie also created the cover art and section dividers.
+
+Raina and Julie live in Ōtautahi, Aotearoa, and love all art that explores self-expression, especially works that help people to see the familiar in new ways.
 
 ## Contact {#contact}
 
